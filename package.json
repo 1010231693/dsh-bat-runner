@@ -54,6 +54,7 @@
     "url": "https://github.com/1010231693/dsh-bat-runner/issues"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
   }
 }

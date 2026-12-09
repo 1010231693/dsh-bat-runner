@@ -38,9 +38,9 @@ After installing, **quit DSH completely and start it again**.
 
 ## Updates
 
+- **0.4.5**: Fixed the log panel snapping back to the right edge when dragged to the far left; it can now slide past the left edge up to half its width.
 - **0.4.4**: Fixed the log panel moving after the DSH window is resized; dragged positions are now kept.
 - **0.4.3**: Improved selected and running states for script entries, and fixed log following and entry border issues.
-- **0.4.2**: Added a Forever log retention option.
 
 ---
 

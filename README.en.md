@@ -33,14 +33,15 @@ After installing, **quit DSH completely and start it again**.
 ## Compatibility & Notes
 
 - Windows only (it relies on `cmd`, PowerShell and `taskkill`).
+- Compatible with DSH 0.2.2 up to (but excluding) 0.4.0, including the 0.3.0 line; outside that range DSH skips this plugin instead of crashing the main app.
 - The panel shows the script's output exactly as it is; output is decoded as GBK by default, and as UTF-8 when the script itself sets `chcp 65001`.
 - The panel keeps the most recent 40 lines by default; change that in the plugin's bundle configuration (`keepLines`).
 
 ## Updates
 
+- **0.4.7**: Compatible with DSH 0.3.0; upgrading DSH no longer keeps the main app from starting.
 - **0.4.6**: Added a pin button to the log panel: click once to pin the panel in place (dragging disabled), click again to release; also fixed an occasional bug where the outer border stayed after the mouse left the panel.
 - **0.4.5**: Fixed the log panel snapping back to the right edge when dragged to the far left; it can now slide past the left edge up to half its width.
-- **0.4.4**: Fixed the log panel moving after the DSH window is resized; dragged positions are now kept.
 
 ---
 

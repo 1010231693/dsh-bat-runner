@@ -39,9 +39,9 @@ After installing, **quit DSH completely and start it again**.
 
 ## Updates
 
+- **0.4.8**: Polished the panel icons and added a feedback entry.
 - **0.4.7**: Compatible with DSH 0.3.0; upgrading DSH no longer keeps the main app from starting.
 - **0.4.6**: Added a pin button to the log panel: click once to pin the panel in place (dragging disabled), click again to release; also fixed an occasional bug where the outer border stayed after the mouse left the panel.
-- **0.4.5**: Fixed the log panel snapping back to the right edge when dragged to the far left; it can now slide past the left edge up to half its width.
 
 ---
 

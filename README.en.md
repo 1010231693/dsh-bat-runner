@@ -33,7 +33,7 @@ After installing, **quit DSH completely and start it again**.
 ## Compatibility & Notes
 
 - Windows only (it relies on `cmd`, PowerShell and `taskkill`).
-- Compatible with DSH 0.2.2 up to (but excluding) 0.4.0, including the 0.3.0 line; outside that range DSH skips this plugin instead of crashing the main app.
+- Compatible with DSH 0.2.0 and above; outside that range DSH skips this plugin instead of crashing the main app.
 - The panel shows the script's output exactly as it is; output is decoded as GBK by default, and as UTF-8 when the script itself sets `chcp 65001`.
 - The panel keeps the most recent 40 lines by default; change that in the plugin's bundle configuration (`keepLines`).
 
